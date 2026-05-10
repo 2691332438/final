@@ -1,0 +1,38 @@
+[
+  {
+    "keywords": ["vaccine", "vaccines", "vaccination", "rabies", "fvrcp", "shots"],
+    "answer": "Cats need current Rabies and FVRCP vaccination records. Vaccination records must be submitted at least 48 hours before boarding check-in."
+  },
+  {
+    "keywords": ["price", "pricing", "cost", "night", "boarding", "fee"],
+    "answer": "Standard cat boarding is $38 per night, a deluxe cat condo upgrade is an additional $12 per night, oral medication administration is $5 per day, and the late pickup fee is $20."
+  },
+  {
+    "keywords": ["first", "first-time", "first stay", "new client", "paperwork"],
+    "answer": "New clients must complete a cat profile form, provide an emergency contact, and share feeding or medication instructions in writing before the first stay."
+  },
+  {
+    "keywords": ["hours", "business hours", "open", "closing", "drop off", "drop-off", "dropoff", "pickup", "pick up"],
+    "answer": "Weekday lobby hours are 9:30 AM to 6:30 PM. Weekend lobby hours are 10:00 AM to 6:00 PM. Cat boarding check-in and pickup are available only during lobby hours."
+  },
+  {
+    "keywords": ["cancel", "cancellation", "refund", "deposit"],
+    "answer": "Reservations canceled more than 48 hours before check-in receive a full refund. The 30% deposit is non-refundable for cancellations made within 48 hours before check-in."
+  },
+  {
+    "keywords": ["injection", "injections", "medicine", "medication", "oral", "pill"],
+    "answer": "Staff can give oral medication if written instructions are provided. Oral medication administration costs $5 per day. F a f i does not administer injections."
+  },
+  {
+    "keywords": ["food", "bring food", "own food", "supplies", "feeding"],
+    "answer": "Owners may bring their cat's own food. If owners do not bring food, F a f i provides a standard dry cat food option. Owners should label food, medication, and supplies with the cat's name."
+  },
+  {
+    "keywords": ["same household", "together", "two cats", "share", "condo"],
+    "answer": "Cats from the same household may share a condo if requested by the owner and approved by staff."
+  },
+  {
+    "keywords": ["sick", "illness", "contagious", "medical", "behavior", "vet"],
+    "answer": "Cats showing signs of contagious illness at check-in cannot be admitted. Staff approval is required for cats with serious medical conditions, and F a f i does not provide veterinary care on site."
+  }
+]

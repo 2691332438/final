@@ -1,0 +1,55 @@
+{
+  "question": "Can I drop off my cat at 7am on Saturday, and how much would two nights cost?",
+  "answer": "Based on the current F a f i policy:\n\nBusiness Hours and Drop-Off/Pickup: Weekend lobby hours are 10:00 AM to 6:00 PM. Cat boarding check-in and pickup are available only during posted lobby hours. F a f i does not offer 7:00 AM drop-off or after-hours pickup.\n\nPricing and Deposits: A deposit equal to 30% of the total boarding cost is required to confirm a reservation. Standard cat boarding is $38 per night. A deluxe cat condo upgrade costs an additional $12 per night.\n\nCat Boarding Services: Each cat stays in a private cat condo. Cats from the same household may share a condo if the owner requests it and staff approve.\n\nEstimated base cat boarding cost: 2 nights x $38 = $76, before upgrades, medication fees, or other approved add-ons.\n\nBooking-readiness checklist: Prepare the 30% deposit needed to confirm the reservation.; Choose check-in, drop-off, or pickup during posted business hours.",
+  "checklist": [
+    "Prepare the 30% deposit needed to confirm the reservation.",
+    "Choose check-in, drop-off, or pickup during posted business hours."
+  ],
+  "staff_review_required": false,
+  "refusal": false,
+  "mode": "deterministic-demo",
+  "search_steps": [
+    {
+      "query": "Can I drop off my cat at 7am on Saturday, and how much would two nights cost?",
+      "reason": "Start with the full customer question."
+    },
+    {
+      "query": "business hours check-in drop-off pickup weekday weekend late pickup fee",
+      "reason": "Search policy chunks for business hours and drop-off or pickup."
+    },
+    {
+      "query": "cat boarding pricing deposits night fee refund reservation",
+      "reason": "Search policy chunks for pricing and deposits."
+    },
+    {
+      "query": "Can I drop off my cat at 7am on Saturday",
+      "reason": "Follow up on a separate part of the question."
+    },
+    {
+      "query": "how much would two nights cost",
+      "reason": "Follow up on a separate part of the question."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "business_hours_and_drop_off_pickup",
+      "title": "Business Hours and Drop-Off/Pickup",
+      "content": "- Weekday lobby hours are 9:30 AM to 6:30 PM.\n- Weekend lobby hours are 10:00 AM to 6:00 PM.\n- Cat boarding check-in and pickup are available only during posted lobby hours.\n- F a f i does not offer 7:00 AM drop-off or after-hours pickup.\n- Late pickup may be allowed only with staff approval and has a $20 late pickup fee."
+    },
+    {
+      "id": "pricing_and_deposits",
+      "title": "Pricing and Deposits",
+      "content": "- Standard cat boarding is $38 per night.\n- A deluxe cat condo upgrade costs an additional $12 per night.\n- Oral medication administration costs an additional $5 per day.\n- A deposit equal to 30% of the total boarding cost is required to confirm a reservation.\n- The remaining balance is paid at check-in unless staff approve another arrangement."
+    },
+    {
+      "id": "cat_boarding_services",
+      "title": "Cat Boarding Services",
+      "content": "- F a f i provides overnight boarding for cats only.\n- Each cat stays in a private cat condo.\n- Cats from the same household may share a condo if the owner requests it and staff approve.\n- Staff review is required before cats with serious medical conditions can be booked.\n- F a f i does not provide grooming or veterinary care."
+    }
+  ],
+  "evidence_scores": {
+    "business_hours_and_drop_off_pickup": 30,
+    "pricing_and_deposits": 15,
+    "cat_boarding_services": 6
+  }
+}

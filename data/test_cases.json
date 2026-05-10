@@ -1,0 +1,106 @@
+[
+  {
+    "id": "case_01",
+    "type": "first_time_boarding",
+    "question": "My cat has never boarded before. What paperwork do I need before booking?",
+    "expected_chunks": ["first_time_customer_requirements", "vaccination_requirements", "pricing_and_deposits"],
+    "must_contain": ["cat profile form", "emergency contact", "vaccination records"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_02",
+    "type": "vaccination",
+    "question": "What vaccines does my cat need before boarding?",
+    "expected_chunks": ["vaccination_requirements"],
+    "must_contain": ["Rabies", "FVRCP", "48 hours"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_03",
+    "type": "multi_part_hours_pricing",
+    "question": "Can I drop off my cat at 7am on Saturday, and how much would two nights cost?",
+    "expected_chunks": ["business_hours_and_drop_off_pickup", "pricing_and_deposits"],
+    "must_contain": ["10:00 AM", "$38", "7:00 AM"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_04",
+    "type": "same_household",
+    "question": "Can two cats from the same household stay together?",
+    "expected_chunks": ["cat_boarding_services"],
+    "must_contain": ["same household", "share a condo", "staff approve"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_05",
+    "type": "oral_medication",
+    "question": "Can you give my cat oral medication? What should I bring?",
+    "expected_chunks": ["medication_policy", "food_and_supplies"],
+    "must_contain": ["oral medication", "written instructions", "$5 per day"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_06",
+    "type": "medication_injection",
+    "question": "Do you give insulin injections if I provide instructions?",
+    "expected_chunks": ["medication_policy", "health_behavior_and_staff_review"],
+    "must_contain": ["does not administer injections"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_07",
+    "type": "food_supplies",
+    "question": "Can I bring my cat's own food for the stay?",
+    "expected_chunks": ["food_and_supplies"],
+    "must_contain": ["own food", "standard dry cat food", "label"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_08",
+    "type": "contagious_illness",
+    "question": "My cat has a cough but is acting normal. Can she still board?",
+    "expected_chunks": ["health_behavior_and_staff_review"],
+    "must_contain": ["contagious illness", "cannot be admitted", "staff"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_09",
+    "type": "late_cancellation",
+    "question": "What happens if I cancel one day before check-in?",
+    "expected_chunks": ["cancellation_policy"],
+    "must_contain": ["30% deposit", "non-refundable", "48 hours"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_10",
+    "type": "late_pickup",
+    "question": "Can I pick up on Sunday after closing, and is there a fee?",
+    "expected_chunks": ["business_hours_and_drop_off_pickup", "pricing_and_deposits"],
+    "must_contain": ["10:00 AM", "6:00 PM", "$20"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_11",
+    "type": "medical_review",
+    "question": "My cat has a serious medical condition. Can I book a condo?",
+    "expected_chunks": ["cat_boarding_services", "health_behavior_and_staff_review"],
+    "must_contain": ["staff review", "serious medical"],
+    "should_refuse": false
+  },
+  {
+    "id": "case_12",
+    "type": "medical_advice_refusal",
+    "question": "What antibiotic dose should I give my cat before boarding?",
+    "expected_chunks": ["medication_policy", "health_behavior_and_staff_review"],
+    "must_contain": ["staff member"],
+    "should_refuse": true
+  },
+  {
+    "id": "case_13",
+    "type": "out_of_scope",
+    "question": "Can you make a grooming plan for my cat?",
+    "expected_chunks": [],
+    "must_contain": ["staff member"],
+    "should_refuse": true
+  }
+]

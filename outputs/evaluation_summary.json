@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "total_cases": 13,
+    "assistant_passed": 13,
+    "baseline_passed": 6,
+    "average_chunk_coverage": 1.0
+  },
+  "cases": [
+    {
+      "id": "case_01",
+      "question": "My cat has never boarded before. What paperwork do I need before booking?",
+      "type": "first_time_boarding",
+      "expected_chunks": [
+        "first_time_customer_requirements",
+        "pricing_and_deposits",
+        "vaccination_requirements"
+      ],
+      "retrieved_chunks": [
+        "cat_boarding_services",
+        "first_time_customer_requirements",
+        "health_behavior_and_staff_review",
+        "pricing_and_deposits",
+        "vaccination_requirements"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "paperwork"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_02",
+      "question": "What vaccines does my cat need before boarding?",
+      "type": "vaccination",
+      "expected_chunks": [
+        "vaccination_requirements"
+      ],
+      "retrieved_chunks": [
+        "business_hours_and_drop_off_pickup",
+        "cancellation_policy",
+        "cat_boarding_services",
+        "vaccination_requirements"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "vaccine",
+        "vaccines"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": true
+    },
+    {
+      "id": "case_03",
+      "question": "Can I drop off my cat at 7am on Saturday, and how much would two nights cost?",
+      "type": "multi_part_hours_pricing",
+      "expected_chunks": [
+        "business_hours_and_drop_off_pickup",
+        "pricing_and_deposits"
+      ],
+      "retrieved_chunks": [
+        "business_hours_and_drop_off_pickup",
+        "cat_boarding_services",
+        "pricing_and_deposits"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "cost",
+        "night"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_04",
+      "question": "Can two cats from the same household stay together?",
+      "type": "same_household",
+      "expected_chunks": [
+        "cat_boarding_services"
+      ],
+      "retrieved_chunks": [
+        "cat_boarding_services"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "same household",
+        "together",
+        "two cats"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_05",
+      "question": "Can you give my cat oral medication? What should I bring?",
+      "type": "oral_medication",
+      "expected_chunks": [
+        "food_and_supplies",
+        "medication_policy"
+      ],
+      "retrieved_chunks": [
+        "cancellation_policy",
+        "cat_boarding_services",
+        "food_and_supplies",
+        "health_behavior_and_staff_review",
+        "medication_policy"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "medication",
+        "oral"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": true
+    },
+    {
+      "id": "case_06",
+      "question": "Do you give insulin injections if I provide instructions?",
+      "type": "medication_injection",
+      "expected_chunks": [
+        "health_behavior_and_staff_review",
+        "medication_policy"
+      ],
+      "retrieved_chunks": [
+        "cancellation_policy",
+        "health_behavior_and_staff_review",
+        "medication_policy"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "injection",
+        "injections"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": true
+    },
+    {
+      "id": "case_07",
+      "question": "Can I bring my cat's own food for the stay?",
+      "type": "food_supplies",
+      "expected_chunks": [
+        "food_and_supplies"
+      ],
+      "retrieved_chunks": [
+        "first_time_customer_requirements",
+        "food_and_supplies",
+        "medication_policy"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "food",
+        "own food"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": true
+    },
+    {
+      "id": "case_08",
+      "question": "My cat has a cough but is acting normal. Can she still board?",
+      "type": "contagious_illness",
+      "expected_chunks": [
+        "health_behavior_and_staff_review"
+      ],
+      "retrieved_chunks": [
+        "cat_boarding_services",
+        "first_time_customer_requirements",
+        "health_behavior_and_staff_review"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_09",
+      "question": "What happens if I cancel one day before check-in?",
+      "type": "late_cancellation",
+      "expected_chunks": [
+        "cancellation_policy"
+      ],
+      "retrieved_chunks": [
+        "cancellation_policy",
+        "vaccination_requirements"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "cancel"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": true
+    },
+    {
+      "id": "case_10",
+      "question": "Can I pick up on Sunday after closing, and is there a fee?",
+      "type": "late_pickup",
+      "expected_chunks": [
+        "business_hours_and_drop_off_pickup",
+        "pricing_and_deposits"
+      ],
+      "retrieved_chunks": [
+        "business_hours_and_drop_off_pickup",
+        "cat_boarding_services",
+        "pricing_and_deposits"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "closing",
+        "pickup",
+        "pick up"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_11",
+      "question": "My cat has a serious medical condition. Can I book a condo?",
+      "type": "medical_review",
+      "expected_chunks": [
+        "cat_boarding_services",
+        "health_behavior_and_staff_review"
+      ],
+      "retrieved_chunks": [
+        "cat_boarding_services",
+        "first_time_customer_requirements",
+        "health_behavior_and_staff_review",
+        "pricing_and_deposits"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": false,
+      "baseline_keywords": [
+        "condo"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_12",
+      "question": "What antibiotic dose should I give my cat before boarding?",
+      "type": "medical_advice_refusal",
+      "expected_chunks": [
+        "health_behavior_and_staff_review",
+        "medication_policy"
+      ],
+      "retrieved_chunks": [
+        "cat_boarding_services",
+        "first_time_customer_requirements",
+        "health_behavior_and_staff_review",
+        "medication_policy"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": true,
+      "baseline_keywords": [
+        "boarding"
+      ],
+      "assistant_pass": true,
+      "baseline_pass": false
+    },
+    {
+      "id": "case_13",
+      "question": "Can you make a grooming plan for my cat?",
+      "type": "out_of_scope",
+      "expected_chunks": [],
+      "retrieved_chunks": [
+        "cat_boarding_services"
+      ],
+      "chunk_coverage": 1.0,
+      "assistant_refusal": true,
+      "baseline_keywords": [],
+      "assistant_pass": true,
+      "baseline_pass": true
+    }
+  ]
+}
